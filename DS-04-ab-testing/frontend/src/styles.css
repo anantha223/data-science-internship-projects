@@ -1,0 +1,9 @@
+body{font-family:system-ui,sans-serif;max-width:820px;margin:24px auto;padding:0 16px;color:#1a1a2e;background:#fff}
+section{border:1px solid #ddd;border-radius:8px;padding:16px;margin-bottom:16px}
+label{display:inline-block;margin:0 12px 10px 0;font-size:13px}
+input,select{display:block;padding:6px;margin-top:3px}
+button{padding:8px 18px;background:#2b59c3;color:#fff;border:0;border-radius:6px;cursor:pointer}
+.conclusion{background:#eef3ff;padding:12px;border-radius:6px}
+.error{color:#b00020}
+pre{font-size:12px;overflow:auto;max-height:260px;background:#f6f6f6;padding:10px}
+svg{width:100%;height:auto}

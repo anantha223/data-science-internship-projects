@@ -1,0 +1,14 @@
+dowhy==0.14
+econml==0.17.1
+fastapi==0.165.0
+httpx==0.29.0
+numpy==2.5.3
+pandas==3.0.5
+pydantic==2.13.5
+pymc==6.4.0
+pytest==9.1.1
+python-multipart==0.0.32
+scikit-learn==1.9.1
+scipy==1.18.1
+statsmodels==0.15.0
+uvicorn==0.54.0
