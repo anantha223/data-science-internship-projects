@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+.env
+DS-03-social-intelligence/data/raw/
+DS-03-social-intelligence/data/liar/
