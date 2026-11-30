@@ -1,0 +1,19 @@
+{
+  "train_rows": 10269,
+  "test_rows": 1283,
+  "accuracy": 0.6204208885424786,
+  "macro_f1": 0.5921121262268703,
+  "roc_auc": 0.6749700652133039,
+  "majority_baseline_accuracy": 0.5666406858924395,
+  "majority_baseline_macro_f1": 0.3616915422885572,
+  "confusion_matrix": [
+    [
+      567,
+      160
+    ],
+    [
+      327,
+      229
+    ]
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "data": "synthetic sample",
+  "posts": 180,
+  "topic_method": "TF-IDF + NMF",
+  "topic_words": {
+    "0": [
+      "battery",
+      "charging",
+      "drains",
+      "phone",
+      "fast",
+      "\u00f0\u00ff"
+    ],
+    "1": [
+      "flooding",
+      "monsoon",
+      "roads",
+      "city",
+      "rain",
+      "\u00f0\u00ff"
+    ],
+    "2": [
+      "great",
+      "football",
+      "goal",
+      "scored",
+      "match",
+      "team"
+    ]
+  },
+  "top_influencers": [
+    [
+      "user00",
+      0.2617265443060565
+    ],
+    [
+      "user10",
+      0.09729283191923842
+    ],
+    [
+      "user09",
+      0.05899598179114839
+    ],
+    [
+      "user05",
+      0.0579493573875027
+    ],
+    [
+      "user16",
+      0.057363070659171206
+    ]
+  ],
+  "communities": 3,
+  "alerts": [
+    {
+      "topic": 0,
+      "day": "2026-11-07"
+    },
+    {
+      "topic": 1,
+      "day": "2026-11-05"
+    },
+    {
+      "topic": 1,
+      "day": "2026-11-09"
+    },
+    {
+      "topic": 2,
+      "day": "2026-11-06"
+    }
+  ]
+}

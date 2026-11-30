@@ -1,0 +1,8 @@
+# Needed only for --sentiment, --bertopic, --neo4j, --elastic
+transformers
+torch
+sentencepiece
+protobuf
+bertopic
+neo4j
+elasticsearch>=8,<9

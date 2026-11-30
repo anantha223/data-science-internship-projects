@@ -1,0 +1,8 @@
+........                                                                 [100%]
+=============================== warnings summary ===============================
+tests/test_social.py::test_topics_separate_themes
+  /usr/local/lib/python3.13/site-packages/sklearn/decomposition/_nmf.py:125: RuntimeWarning: invalid value encountered in sqrt
+    return np.sqrt(res * 2)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+8 passed, 1 warning in 1.25s
